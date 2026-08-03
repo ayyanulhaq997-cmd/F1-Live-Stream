@@ -1,0 +1,166 @@
+1. Replace LIVE indicator with Rive animation (High priority)
+
+Create a Rive component:
+
+LivePulse.riv
+
+Animation:
+
+Red circle pulses
+Glow effect expands
+Small particles move
+
+State:
+
+LIVE = true/false
+
+When race is paused:
+
+Animation slows down
+
+When live:
+
+Full pulse speed
+2. Create Rive racing car animation
+
+Instead of only SVG moving cars:
+
+Create:
+
+RaceCar.riv
+
+States:
+
+Normal
+Overtake
+CrashAlert
+PitStop
+
+Example:
+
+Normal:
+
+Wheel rotation
+Small vibration
+
+Overtake:
+
+Speed lines
+Car acceleration
+Glow effect
+
+PitStop:
+
+Car stops
+Tire animation
+
+This single feature will strongly improve your Rive score.
+
+3. Make event overlays Rive-powered
+
+Current:
+
+"FASTEST LAP" overlay
+
+Upgrade:
+
+Rive animation:
+
+Fastest Lap:
+
+Golden flash
+Trophy icon animation
+Driver card slides in
+
+Overtake:
+
+Green racing arrows
+Speed trails
+
+Safety Car:
+
+Yellow warning animation
+4. Add data binding demo
+
+This is important because the challenge mentions data binding.
+
+Create a small fake data controller:
+
+Example:
+
+raceData = {
+ lap: 42,
+ speed: 342,
+ driver: "Max Verstappen",
+ position: 1,
+ event: "OVERTAKE"
+}
+
+Connect:
+
+Rive →
+
+Lap number
+Speed gauge
+Driver status
+Alert state
+
+Then you can say:
+
+"The broadcast graphics react to live race data through Rive state machines and data binding."
+
+5. Improve the demo video
+
+Do NOT just record the screen.
+
+Make a cinematic 40-second video:
+
+0-5 sec
+Show full interface.
+
+Text:
+"APEX LIVE — Next Generation Motorsport Broadcast UI"
+
+5-15 sec
+Click Overtake.
+
+Show:
+
+Cars accelerate
+Position changes
+Broadcast alert
+
+15-25 sec
+Trigger Pit Stop.
+
+Show:
+
+Driver telemetry changes
+Tire update
+
+25-35 sec
+Trigger Fastest Lap.
+
+Show:
+
+Celebration animation
+
+35-40 sec
+Zoom out.
+
+Text:
+"Powered by Rive interactive motion and data-driven UI"
+
+One more idea that could make it stand out:
+
+Add a "Director Mode" button.
+
+When clicked:
+
+Camera zoom animation
+Different broadcast layouts:
+Race view
+Driver view
+Statistics view
+
+This makes it feel like an actual TV production system.
