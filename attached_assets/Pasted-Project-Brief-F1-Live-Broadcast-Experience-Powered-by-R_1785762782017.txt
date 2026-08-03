@@ -1,0 +1,314 @@
+Project Brief: F1 Live Broadcast Experience Powered by Rive
+Project Name
+
+Apex Live — Next Generation Formula 1 Broadcast UI
+
+Concept
+
+Create a futuristic live Formula 1 broadcast interface that feels like a professional TV graphics system. The application displays real-time race information with animated visuals, interactive transitions, and data-driven components.
+
+The goal is to show how Rive can transform a normal dashboard into a dynamic broadcast experience where every event creates a visual reaction.
+
+The interface should look premium, modern, cinematic, and suitable for a global racing event.
+
+Design Direction
+Visual Style
+Dark futuristic racing theme
+Premium motorsport feeling
+Inspired by Formula 1 broadcast graphics
+Clean professional layout
+High contrast visuals
+Smooth motion everywhere
+Colors
+
+Primary:
+
+Black (#050505)
+Carbon gray (#151515)
+
+Accent:
+
+Racing red (#FF2D2D)
+Neon green (#00FF85)
+Electric blue (#00A8FF)
+White text
+Typography
+
+Use:
+
+Bold condensed headings
+Clean modern body text
+Large numbers for race statistics
+Main Screen: Full Screen Race Broadcast
+
+Create a 1920x1080 broadcast-style layout.
+
+Top Header
+
+Display:
+
+APEX LIVE
+
+Round 12
+Monaco Grand Prix
+
+LIVE indicator:
+
+Red glowing circle
+Pulsing animation
+"LIVE" text
+
+Current lap:
+Lap 42 / 78
+
+Race timer:
+01:32:45
+
+Main Center Area
+Animated Race Track
+
+Create a simplified Monaco circuit map.
+
+Features:
+
+Track line animation
+Moving car indicators
+Driver colors
+Position changes
+
+Cars:
+
+P1 Red car
+P2 Blue car
+P3 Yellow car
+P4 Green car
+P5 Orange car
+
+When a car moves:
+
+Smooth animation
+Position update
+Driver name appears
+Left Panel: Live Standings Tower
+
+Create vertical leaderboard.
+
+Example:
+
+1
+MAX VERSTAPPEN
+RED BULL
++0.000
+
+2
+LEWIS HAMILTON
+MERCEDES
++2.431
+
+3
+CHARLES LECLERC
+FERRARI
++5.210
+
+Animation:
+
+When positions change:
+
+Row slides smoothly
+Previous position flashes
+New position highlights
+
+Use Rive state machine for:
+
+Position changes
+Highlight effects
+Right Panel: Driver Telemetry
+
+Show selected driver information.
+
+Example:
+
+MAX VERSTAPPEN
+
+Speed:
+342 KM/H
+
+RPM:
+12,400
+
+DRS:
+ACTIVE
+
+Tire:
+SOFT
+
+Fuel:
+42%
+
+Animations:
+
+Speed number changes smoothly.
+
+RPM meter rotates.
+
+Tire icon changes color depending on condition.
+
+Bottom Broadcast Ticker
+
+Create a scrolling news ticker.
+
+Messages:
+
+"VERSTAPPEN SETS FASTEST LAP"
+
+"HAMILTON ENTERING PIT LANE"
+
+"RAIN EXPECTED IN 10 MINUTES"
+
+"SAFETY CAR DEPLOYED"
+
+Animation:
+
+Continuous horizontal movement
+New messages enter smoothly
+Live Event System
+
+Create random race events.
+
+Every 5-10 seconds trigger:
+
+Event 1:
+FASTEST LAP
+
+Animation:
+
+Full screen notification
+Driver photo/card
+Racing sound style visual effect
+
+Event 2:
+PIT STOP
+
+Animation:
+
+Car stops
+Tire animation
+Timer appears
+
+Event 3:
+OVERTAKE
+
+Animation:
+
+Two cars pass
+Position changes
+Green highlight effect
+
+Event 4:
+SAFETY CAR
+
+Animation:
+
+Yellow warning overlay
+Flashing indicators
+Rive Features To Implement
+1. State Machines
+
+Create states:
+
+Race_Normal
+
+Race_Overtake
+
+Race_Pitstop
+
+Race_FastestLap
+
+Race_SafetyCar
+
+Transitions should happen based on data changes.
+
+2. Data Binding
+
+Bind:
+
+Driver positions
+Lap number
+Speed
+RPM
+Tire status
+Race alerts
+
+Changing data should update UI automatically.
+
+3. Animated Components
+
+Create reusable Rive components:
+
+Live indicator
+Racing car animation
+Speed gauge
+RPM meter
+Tire condition indicator
+Alert popup
+Position change animation
+Interaction Features
+
+Add user controls:
+
+Button:
+"Trigger Overtake"
+
+Result:
+
+Cars animate
+Leaderboard updates
+Notification appears
+
+Button:
+"Pit Stop"
+
+Result:
+
+Pit animation
+Tire change
+Timer countdown
+
+Button:
+"Fastest Lap"
+
+Result:
+
+Celebration animation
+Driver highlight
+Responsive Design
+
+Desktop:
+Full broadcast experience
+
+Tablet:
+Panels resize
+
+Mobile:
+Stacked cards:
+
+Score
+Driver
+Telemetry
+Events
+Technology
+
+Frontend:
+
+React / Next.js
+Tailwind CSS
+
+Animation:
+
+Rive Runtime
+
+Architecture:
+
+Reusable components
+Clean folder structure
+Modern UI patterns

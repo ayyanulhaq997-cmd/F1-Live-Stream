@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Apex Live"
+description = "Apex Live is a cinematic Formula 1 live broadcast UI. It displays an animated Monaco circuit map with moving car indicators, a live driver standings leaderboard with animated position changes, a driver telemetry panel showing speed/RPM/DRS/tire/fuel, a scrolling news ticker, and a live event system (fastest lap, pit stop, overtake, safety car overlays). The app simulates real-time race data with smooth animations throughout — designed to look and feel like professional F1 TV graphics."
+version = "1.0.0"
+id = "artifacts/apex-live"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25116
+
+[services.development]
+run = "pnpm --filter @workspace/apex-live run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/apex-live", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/apex-live/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25116"
+BASE_PATH = "/"
